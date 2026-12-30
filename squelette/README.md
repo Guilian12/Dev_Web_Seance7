@@ -21,8 +21,8 @@ Créez une base PostgreSQL puis adaptez `.env` :
 ```env
 PORT=3000
 DATABASE_URL=postgresql://cyclofix:cyclofix@localhost:5432/cyclofix
-SESSION_SECRET=bb4e7a25f72a16884c2a5b32ac879753
-KARIM_API_KEY=kar_ad0c870ecd
+SESSION_SECRET=valeur-cle-alphanum-longue-secrete
+KARIM_API_KEY=valeur-cle-alphanum-api-secrete
 ```
 
 SESSION_SECRET n'est pas utilisé pour signer les mots de passe ou les cookies : les jetons de session sont des valeurs aléatoires de 32 octets, eux aussi conservés en base. La variable est réservée à une évolution future. KARIM_API_KEY est obligatoire pour l'outil de récupération.
