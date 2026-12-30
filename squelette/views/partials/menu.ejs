@@ -1,0 +1,12 @@
+<header>
+  <a class="brand" href="/">Cyclo'Fix</a>
+  <nav>
+    <% if (currentUser) { %>
+      <a href="/espace">Mon compte</a>
+      <a href="/deconnexion">Se déconnecter</a>
+    <% } else { %>
+      <a href="/connexion">Se connecter</a>
+      <a href="/inscription">Créer un compte</a>
+    <% } %>
+  </nav>
+</header>

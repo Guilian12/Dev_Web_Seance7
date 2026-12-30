@@ -1,0 +1,30 @@
+{
+  "name": "Cyclo'Fix",
+  "version": "1.0.0",
+  "description": "R301 seance 7 - codelab : gestion des comptes",
+  "author": "LEVEQUE Guilian",
+  "etudiant": {
+    "prenom": "Guilian",
+    "nom": "LEVEQUE",
+    "groupe": "S3-A1"
+  },
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node serveur.js",
+    "dev": "node --watch serveur.js",
+    "verifier": "node scripts/verifier.js",
+    "init-db": "node scripts/init-db.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "ejs": "7.0.1",
+    "express": "5.2.1",
+    "express-session": "^1.19.0",
+    "method-override": "3.0.0",
+    "pg": "^8.23.1",
+    "swagger-ui-express": "^5.0.1"
+  }
+}

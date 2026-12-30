@@ -1,0 +1,21 @@
+<%- include('partials/layout-head') %>
+<h1>Réinitialiser le mot de passe</h1>
+<% if (errors.general) { %><p class="error"><%= errors.general %></p><% } %>
+<form method="post" action="/mot-de-passe-oublie/reinitialiser">
+  <label>Email
+    <input type="email" name="email" value="<%= values.email || '' %>" required>
+  </label>
+  <label>Code à 6 chiffres
+    <input name="code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required>
+  </label>
+  <label>Nouveau mot de passe
+    <input type="password" name="nouveau_motdepasse" minlength="10" required>
+  </label>
+  <% if (errors.nouveau) { %><p class="error"><%= errors.nouveau %></p><% } %>
+  <label>Confirmation
+    <input type="password" name="nouveau_motdepasse_confirmation" minlength="10" required>
+  </label>
+  <% if (errors.confirmation) { %><p class="error"><%= errors.confirmation %></p><% } %>
+  <button type="submit">Changer le mot de passe</button>
+</form>
+<%- include('partials/layout-foot') %>

@@ -1,0 +1,16 @@
+<%- include('partials/layout-head') %>
+<h1>Se connecter</h1>
+<% if (message) { %><p class="success"><%= message %></p><% } %>
+<% if (errors.general) { %><p class="error"><%= errors.general %></p><% } %>
+<form method="post" action="/connexion">
+  <input type="hidden" name="returnTo" value="<%= values.returnTo || '' %>">
+  <label>Email
+    <input type="email" name="email" value="<%= values.email || '' %>" required>
+  </label>
+  <label>Mot de passe
+    <input type="password" name="motdepasse" required>
+  </label>
+  <button type="submit">Se connecter</button>
+</form>
+<p><a href="/mot-de-passe-oublie">Mot de passe oublié ?</a></p>
+<%- include('partials/layout-foot') %>

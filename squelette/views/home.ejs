@@ -1,0 +1,11 @@
+<%- include('partials/layout-head') %>
+<section>
+  <h1>Bienvenue chez Cyclo'Fix</h1>
+  <p>Votre atelier de réparation de vélos à Belfort.</p>
+  <% if (!currentUser) { %>
+    <p><a class="button" href="/connexion">Se connecter</a> <a href="/inscription">Créer un compte</a></p>
+  <% } else { %>
+    <p><a class="button" href="/espace">Accéder à mon compte</a></p>
+  <% } %>
+</section>
+<%- include('partials/layout-foot') %>

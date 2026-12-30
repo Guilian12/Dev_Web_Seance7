@@ -1,0 +1,11 @@
+<%- include('partials/layout-head') %>
+<h1>Mot de passe oublié</h1>
+<% if (message) { %><p class="success"><%= message %></p><% } %>
+<form method="post" action="/mot-de-passe-oublie/demander">
+  <label>Email
+    <input type="email" name="email" value="<%= values.email || '' %>" required>
+  </label>
+  <button type="submit">Demander un code</button>
+</form>
+<p><a href="/mot-de-passe-oublie/reinitialiser">J'ai déjà reçu mon code</a></p>
+<%- include('partials/layout-foot') %>

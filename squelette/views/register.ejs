@@ -1,0 +1,27 @@
+<%- include('partials/layout-head') %>
+<h1>Créer un compte</h1>
+<% if (errors.general) { %><p class="error"><%= errors.general %></p><% } %>
+<form method="post" action="/inscription">
+  <label>Prénom
+    <input name="prenom" value="<%= values.prenom || '' %>" required>
+  </label>
+  <% if (errors.prenom) { %><p class="error"><%= errors.prenom %></p><% } %>
+  <label>Nom
+    <input name="nom" value="<%= values.nom || '' %>" required>
+  </label>
+  <% if (errors.nom) { %><p class="error"><%= errors.nom %></p><% } %>
+  <label>Email
+    <input type="email" name="email" value="<%= values.email || '' %>" required>
+  </label>
+  <% if (errors.email) { %><p class="error"><%= errors.email %></p><% } %>
+  <label>Mot de passe
+    <input type="password" name="motdepasse" minlength="10" required>
+  </label>
+  <% if (errors.motdepasse) { %><p class="error"><%= errors.motdepasse %></p><% } %>
+  <label>Confirmation du mot de passe
+    <input type="password" name="motdepasse_confirmation" minlength="10" required>
+  </label>
+  <% if (errors.motdepasse_confirmation) { %><p class="error"><%= errors.motdepasse_confirmation %></p><% } %>
+  <button type="submit">Créer mon compte</button>
+</form>
+<%- include('partials/layout-foot') %>
